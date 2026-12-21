@@ -23,7 +23,7 @@ I build data products that make model and business decisions easier to trust. My
 
 I watch fast-rising open source in agent evals (Promptfoo, DeepEval v3.9, Giskard v3, NVIDIA SkillEvaluator/AutoFA, ProactiveInquirer need graphs, agent-crop, Valen Roller harness collects, RELAI agent-eval-loop, WebsiteBench, claw-eval Pass^3, agent-trace, Langfuse/OpenTelemetry), then land a **measured twist** in the repos above: evidence gates, local benchmarks, and stated limits instead of token-savings hype.
 
-Recent examples: TraceBench hub ([`PORTFOLIO_EVALS`](https://github.com/Rajkumar-Ravichandran/TraceBench/blob/main/integrations/PORTFOLIO_EVALS.md)) with Evidence Ledgers abstain scorer, Hindsight OTLP recall suites, RELAI/AutoFA/agent-crop discover imports, Roller→Harbor paired harness stats, `evidence_need_graph`; KGA full SkillEvaluator matrix + pytest CI; Giskard exports on ChartScope and ds-decision; feed-health `--relai-out` on Near-Real-Time-Alerts.
+Recent examples: TraceBench hub ([`PORTFOLIO_EVALS`](https://github.com/Rajkumar-Ravichandran/TraceBench/blob/main/integrations/PORTFOLIO_EVALS.md)) with Tinman OpenClaw security discover import, Evidence Ledgers abstain scorer, Hindsight OTLP suites, RELAI/AutoFA/agent-crop cards, Roller harness stats; KGA bundled TraceBench export smoke + need graphs; Giskard exports on ChartScope and ds-decision; feed-health `--relai-out` on Alerts.
 
 Each top-six repo includes `docs/PORTFOLIO_EVALS.md` (TraceBench uses `integrations/`) describing how eval layers compose.
 
