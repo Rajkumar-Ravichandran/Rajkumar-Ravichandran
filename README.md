@@ -19,6 +19,12 @@ I build data products that make model and business decisions easier to trust. My
 | [Near-Real-Time Alerts](https://github.com/Rajkumar-Ravichandran/Near-Real-Time-Alerts) | An end-to-end alerting system with source history, freshness checks, and an accessible dashboard. |
 | [Credit Card Tracker App](https://github.com/Rajkumar-Ravichandran/Credit-Card-Tracker-App) | A searchable card discovery app with a responsive interface and accessible controls. |
 
+## Trend radar
+
+I watch fast-rising open source in agent evals and context compression, then land a **measured twist** in the repos above: evidence gates, local benchmarks, and stated limits instead of token-savings hype. TraceBench documents the pattern in `integrations/HEADROOM.md` (log-dedupe context strategy).
+
+Each top-six repo includes `docs/PORTFOLIO_EVALS.md` (TraceBench uses `integrations/`) describing how eval layers compose.
+
 ## How I work
 
 - Keep experiments reproducible and inspectable.
