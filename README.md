@@ -21,11 +21,15 @@ I build data products that make model and business decisions easier to trust. My
 
 ## Trend radar
 
-I watch fast-rising open source in agent evals (Promptfoo, DeepEval v3.9, Giskard v3, NVIDIA SkillEvaluator/AutoFA, ProactiveInquirer need graphs, agent-crop, Valen Roller harness collects, RELAI agent-eval-loop, WebsiteBench, claw-eval Pass^3, agent-trace, Langfuse/OpenTelemetry), then land a **measured twist** in the repos above: evidence gates, local benchmarks, and stated limits instead of token-savings hype.
+I track fast-growing work in agent evaluation, tool use, and local inference. I use it to select methods that can be tested against a real portfolio need.
 
-Recent examples: TraceBench hub ([`PORTFOLIO_EVALS`](https://github.com/Rajkumar-Ravichandran/TraceBench/blob/main/integrations/PORTFOLIO_EVALS.md)) with EvalView/MCPMark/agent-eval-platform imports, Tinman security discover, Evidence Ledgers + cross-repo abstain compose (ds-decision, ChartScope), RELAI discover stack; KGA SkillEvaluator + export smoke; Giskard/abstain on ChartScope and ds-decision; Alerts feed-health `--relai-out`.
+| Trend area | Portfolio application | Evidence |
+| --- | --- | --- |
+| Agent trace evaluation | Compare trace behavior with deterministic, local regression checks. | [TraceBench integrations](https://github.com/Rajkumar-Ravichandran/TraceBench/tree/main/integrations) · [Hindsight session report](https://github.com/Rajkumar-Ravichandran/TraceBench/blob/main/examples/hindsight-session-demo-report.html) |
+| Agent skill evaluation | Check skill discovery and execution with repeatable fixtures and explicit limits. | [Knowledge Graph Data Agent evaluation](https://github.com/Rajkumar-Ravichandran/knowledge-graph-data-agent/tree/main/eval) |
+| Abstention and decision quality | Measure when systems should return no answer, and connect those results to downstream decisions. | [ChartScope benchmark](https://github.com/Rajkumar-Ravichandran/gemma-chart-reliability-benchmark) · [DS Decision Agents](https://github.com/Rajkumar-Ravichandran/ds-decision-agents) |
 
-Each top-six repo includes `docs/PORTFOLIO_EVALS.md` (TraceBench uses `integrations/`) describing how eval layers compose.
+These examples show the method I use: define a measurable question, build a reproducible local evaluation, and document what the result does not prove.
 
 ## How I work
 
