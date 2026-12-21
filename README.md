@@ -21,7 +21,9 @@ I build data products that make model and business decisions easier to trust. My
 
 ## Trend radar
 
-I watch fast-rising open source in agent evals and context compression, then land a **measured twist** in the repos above: evidence gates, local benchmarks, and stated limits instead of token-savings hype. TraceBench documents the pattern in `integrations/HEADROOM.md` (log-dedupe context strategy).
+I watch fast-rising open source in agent evals (Promptfoo, DeepEval v3.9 agentic metrics, NVIDIA SkillEvaluator, agent-trace, Langfuse/OpenTelemetry), then land a **measured twist** in the repos above: evidence gates, local benchmarks, and stated limits instead of token-savings hype.
+
+Recent examples: TraceBench `integrations/HEADROOM.md` + `PROMPTFOO.md` (deterministic gates without LLM rubrics), KGA ↔ TraceBench context export, feed-health regression on Near-Real-Time-Alerts, DeepEval-shaped exports on ChartScope and ds-decision simulators.
 
 Each top-six repo includes `docs/PORTFOLIO_EVALS.md` (TraceBench uses `integrations/`) describing how eval layers compose.
 
