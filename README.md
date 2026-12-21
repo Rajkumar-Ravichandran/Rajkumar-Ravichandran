@@ -21,9 +21,9 @@ I build data products that make model and business decisions easier to trust. My
 
 ## Trend radar
 
-I watch fast-rising open source in agent evals (Promptfoo, DeepEval v3.9, Giskard v3, NVIDIA SkillEvaluator/AutoFA, ProactiveInquirer need graphs, RELAI agent-eval-loop, WebsiteBench, claw-eval Pass^3, agent-trace, Langfuse/OpenTelemetry), then land a **measured twist** in the repos above: evidence gates, local benchmarks, and stated limits instead of token-savings hype.
+I watch fast-rising open source in agent evals (Promptfoo, DeepEval v3.9, Giskard v3, NVIDIA SkillEvaluator/AutoFA, ProactiveInquirer need graphs, agent-crop local friction, RELAI agent-eval-loop, WebsiteBench, claw-eval Pass^3, agent-trace, Langfuse/OpenTelemetry), then land a **measured twist** in the repos above: evidence gates, local benchmarks, and stated limits instead of token-savings hype.
 
-Recent examples: TraceBench RELAI stack + AutoFA discover import + judge-free `evidence_need_graph` on context benchmarks, Harbor/WebsiteBench harness import, Giskard-shaped exports on ChartScope and ds-decision simulators, SkillEvaluator tier-1 on all KGA skills, feed-health `--relai-out` on Near-Real-Time-Alerts.
+Recent examples: TraceBench RELAI stack (AutoFA + agent-crop discover imports, `evidence_need_graph`), agent-strace session pairing, Harbor/WebsiteBench harness import, Giskard-shaped exports on ChartScope and ds-decision simulators, SkillEvaluator tier-1 on all KGA skills with pytest CI, feed-health `--relai-out` on Near-Real-Time-Alerts.
 
 Each top-six repo includes `docs/PORTFOLIO_EVALS.md` (TraceBench uses `integrations/`) describing how eval layers compose.
 
