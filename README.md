@@ -10,14 +10,16 @@ I build data products that make model and business decisions easier to trust. My
 
 ## Selected work
 
-| Project | What it demonstrates |
+These six projects show the work I want to be known for: sound decisions, measurable AI systems, and useful data products.
+
+| Project | Evidence of depth |
 | --- | --- |
-| [Knowledge Graph Data Agent](https://github.com/Rajkumar-Ravichandran/knowledge-graph-data-agent) | Metric definitions, guarded SQL, data contracts, and evaluation for analytics agents. |
-| [DS Decision Agents](https://github.com/Rajkumar-Ravichandran/ds-decision-agents) | Causal and statistical decision workflows with synthetic experiments, diagnostics, and measured limits. |
-| [TraceBench](https://github.com/Rajkumar-Ravichandran/TraceBench) | Deterministic local regression evaluation for agent traces, with reproducible benchmark results. |
-| [Gemma Chart Reliability Benchmark](https://github.com/Rajkumar-Ravichandran/gemma-chart-reliability-benchmark) | A reproducible local benchmark for chart question answering, with measured results and stated limits. |
-| [Agent Context Graph](https://github.com/Rajkumar-Ravichandran/agent-context-graph) | Local-first agent context/memory graph with eval-gated `acg bench` recall, hybrid embeddings, and TraceBench `acg-discover-import` ([#150](https://github.com/Rajkumar-Ravichandran/TraceBench/pull/150)). |
-| [DataPipelineReviewBench](https://github.com/Rajkumar-Ravichandran/DataPipelineReviewBench) | Offline evaluation of data-science code-review agents across executable defects, clean controls, calibration, and localization. |
+| [DS Decision Agents](https://github.com/Rajkumar-Ravichandran/ds-decision-agents) | Causal estimators, experiment diagnostics, and a power-aware portfolio planner checked against an exhaustive oracle. |
+| [ChartScope](https://github.com/Rajkumar-Ravichandran/gemma-chart-reliability-benchmark) | Local multimodal tests for chart questions, image degradation, temporal updates, and abstention, with measured limits. |
+| [TraceBench](https://github.com/Rajkumar-Ravichandran/TraceBench) | Offline, deterministic evaluation for agent traces and workflow regressions, including OTel and ATIF inputs. |
+| [Knowledge Graph Data Agent](https://github.com/Rajkumar-Ravichandran/knowledge-graph-data-agent) | Metric and schema grounding, guarded SQL, data contracts, and local evaluation for analytics agents. |
+| [Stochastic Ops OR](https://github.com/Rajkumar-Ravichandran/stochastic-ops-or) | Monte Carlo staffing analysis and quantile-aware shift optimization, with separate planning and validation draws. |
+| [DataPipelineReviewBench](https://github.com/Rajkumar-Ravichandran/DataPipelineReviewBench) | Offline review-agent benchmark with executable data defects, clean controls, calibration, and source-span scoring. |
 
 ## Trend radar
 
