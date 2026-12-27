@@ -19,7 +19,7 @@ These six projects show the work I want to be known for: sound decisions, measur
 | [TraceBench](https://github.com/Rajkumar-Ravichandran/TraceBench) | Offline, deterministic evaluation for agent traces and workflow regressions, including OTel and ATIF inputs. |
 | [Knowledge Graph Data Agent](https://github.com/Rajkumar-Ravichandran/knowledge-graph-data-agent) | Metric and schema grounding, guarded SQL, data contracts, and local evaluation for analytics agents. |
 | [Stochastic Ops OR](https://github.com/Rajkumar-Ravichandran/stochastic-ops-or) | Monte Carlo staffing analysis and quantile-aware shift optimization, with separate planning and validation draws. |
-| [DataPipelineReviewBench](https://github.com/Rajkumar-Ravichandran/DataPipelineReviewBench) | Offline review-agent benchmark with executable data defects, clean controls, calibration, and source-span scoring. |
+| [DataPipelineReviewBench](https://github.com/Rajkumar-Ravichandran/DataPipelineReviewBench) | Offline data-science code-review benchmark with executable defects, clean controls, calibration, source spans, and lifecycle-stage scores. |
 
 ## Trend radar
 
