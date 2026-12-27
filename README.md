@@ -12,13 +12,12 @@ I build data products that make model and business decisions easier to trust. My
 
 | Project | What it demonstrates |
 | --- | --- |
-| [TraceBench](https://github.com/Rajkumar-Ravichandran/TraceBench) | Deterministic local regression evaluation for agent traces, with reproducible benchmark results. |
 | [Knowledge Graph Data Agent](https://github.com/Rajkumar-Ravichandran/knowledge-graph-data-agent) | Metric definitions, guarded SQL, data contracts, and evaluation for analytics agents. |
-| [Gemma Chart Reliability Benchmark](https://github.com/Rajkumar-Ravichandran/gemma-chart-reliability-benchmark) | A reproducible local benchmark for chart question answering, with measured results and stated limits. |
 | [DS Decision Agents](https://github.com/Rajkumar-Ravichandran/ds-decision-agents) | Causal and statistical decision workflows with synthetic experiments, diagnostics, and measured limits. |
-| [Near-Real-Time Alerts](https://github.com/Rajkumar-Ravichandran/Near-Real-Time-Alerts) | An end-to-end alerting system with source history, freshness checks, and an accessible dashboard. |
-| [Credit Card Tracker App](https://github.com/Rajkumar-Ravichandran/Credit-Card-Tracker-App) | A searchable card discovery app with a responsive interface and accessible controls. |
+| [TraceBench](https://github.com/Rajkumar-Ravichandran/TraceBench) | Deterministic local regression evaluation for agent traces, with reproducible benchmark results. |
+| [Gemma Chart Reliability Benchmark](https://github.com/Rajkumar-Ravichandran/gemma-chart-reliability-benchmark) | A reproducible local benchmark for chart question answering, with measured results and stated limits. |
 | [Agent Context Graph](https://github.com/Rajkumar-Ravichandran/agent-context-graph) | Local-first agent context/memory graph with eval-gated `acg bench` recall, hybrid embeddings, and TraceBench `acg-discover-import` ([#150](https://github.com/Rajkumar-Ravichandran/TraceBench/pull/150)). |
+| [DataPipelineReviewBench](https://github.com/Rajkumar-Ravichandran/DataPipelineReviewBench) | Offline evaluation of data-science code-review agents across executable defects, clean controls, calibration, and localization. |
 
 ## Trend radar
 
