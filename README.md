@@ -14,12 +14,12 @@ These six projects show the work I want to be known for: sound decisions, measur
 
 | Project | Evidence of depth |
 | --- | --- |
-| [DS Decision Agents](https://github.com/Rajkumar-Ravichandran/ds-decision-agents) | Causal estimators, experiment diagnostics, and a power-aware portfolio planner checked against an exhaustive oracle. |
-| [ChartScope](https://github.com/Rajkumar-Ravichandran/gemma-chart-reliability-benchmark) | Local multimodal tests for chart questions, image degradation, temporal updates, and abstention, with measured limits. |
-| [TraceBench](https://github.com/Rajkumar-Ravichandran/TraceBench) | Offline, deterministic evaluation for agent traces and workflow regressions, including OTel and ATIF inputs. |
 | [Knowledge Graph Data Agent](https://github.com/Rajkumar-Ravichandran/knowledge-graph-data-agent) | Metric and schema grounding, guarded SQL, data contracts, and local evaluation for analytics agents. |
-| [Stochastic Ops OR](https://github.com/Rajkumar-Ravichandran/stochastic-ops-or) | Monte Carlo staffing analysis and quantile-aware shift optimization, with separate planning and validation draws. |
-| [DataPipelineReviewBench](https://github.com/Rajkumar-Ravichandran/DataPipelineReviewBench) | Offline data-science code-review benchmark with executable defects, clean controls, calibration, source spans, and lifecycle-stage scores. |
+| [TraceBench](https://github.com/Rajkumar-Ravichandran/TraceBench) | Offline, deterministic evaluation for agent traces and workflow regressions, including OTel and ATIF inputs. |
+| [ChartScope](https://github.com/Rajkumar-Ravichandran/gemma-chart-reliability-benchmark) | Local multimodal tests for chart questions, visual changes, temporal updates, and abstention, with measured limits. |
+| [DS Decision Agents](https://github.com/Rajkumar-Ravichandran/ds-decision-agents) | Experiment diagnostics, causal estimators, and simulator-graded decisions with explicit statistical limits. |
+| [Near-Real-Time Alerts](https://github.com/Rajkumar-Ravichandran/Near-Real-Time-Alerts) | Public-feed monitoring with source provenance, visible fallback states, bounded requests, and offline reliability reports. |
+| [Credit Card Tracker App (CreditMantle)](https://github.com/Rajkumar-Ravichandran/Credit-Card-Tracker-App) | Responsive card-benefit, bill, recurring-charge, and calendar tracking with explicit limits on unverified data. |
 
 ## Trend radar
 
