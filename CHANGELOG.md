@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-01
+
+- Update the KGA portfolio summary to describe fail-closed local evaluation and SQL-stage prompt eligibility checks.
+
 ## 2026-12-31
 
 - Aligned the profile's six selected projects with the repositories chosen as the main portfolio. Updated the project summaries to match their current scope.
