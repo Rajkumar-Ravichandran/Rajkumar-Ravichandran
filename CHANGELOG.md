@@ -2,6 +2,7 @@
 
 ## 2027-01-02
 
+- Update the trend radar and latest work links to include the merged Agent Evals Lab skill discovery audit. State its limits: it checks metadata and documented paths, not live model selection.
 - Refresh the portfolio profile with the TraceBench SQLite importer, the KGA optional-dependency warning, and the Agent Evals Lab worktree verification. Label older integration links as examples.
 
 ## 2027-01-01
