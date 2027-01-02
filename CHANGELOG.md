@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-02
+
+- Refresh the portfolio profile with the TraceBench SQLite importer, the KGA optional-dependency warning, and the Agent Evals Lab worktree verification. Label older integration links as examples.
+
 ## 2027-01-01
 
 - Update the KGA portfolio summary to describe fail-closed local evaluation and SQL-stage prompt eligibility checks.
